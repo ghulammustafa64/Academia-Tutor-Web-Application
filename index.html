@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Connect - Ultimate Tutor Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar-area">
+        <nav class="nav-container">
+            <div class="brand-logo">ACADEMIA</div>
+            <div class="mobile-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#subjects">Subjects</a></li>
+                <li><a href="#tutors">Tutors</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-secondary">Log In</button>
+                <button class="btn-primary">Join Now</button>
+            </div>
+        </nav>
+    </header>
+
+    <div id="profileModal" class="modal-wrapper">
+        <div class="modal-container">
+            <button class="modal-close-btn" id="closeBtn">X</button>
+            <div class="modal-content">
+                <img src="" alt="Tutor" id="m-img" class="modal-avatar">
+                <h2 id="m-name"></h2>
+                <p id="m-sub" class="modal-tag"></p>
+                <div class="modal-stats">
+                    <div class="m-stat-box">Rating: <span id="m-rate"></span></div>
+                    <div class="m-stat-box">Rate: <span id="m-price"></span></div>
+                </div>
+                <p class="modal-bio">This professional educator provides top-tier academic guidance using modern teaching methods. With years of experience, they ensure students achieve their desired learning outcomes through interactive 1-on-1 sessions.</p>
+                <button class="btn-confirm-hire">Hire This Professional</button>
+            </div>
+        </div>
+    </div>
+
+    <section id="home" class="hero-block">
+        <div class="hero-content-box">
+            <div class="hero-text-side">
+                <span class="hero-badge">Verified Expert Tutors</span>
+                <h1>Excellence in Online Learning</h1>
+                <p>Book private 1-on-1 sessions with the world's best teachers. Our platform connects parents and students with specialized educators for all subjects and grades.</p>
+                <div class="search-bar-wrap">
+                    <input type="text" placeholder="Find a subject or tutor...">
+                    <button class="btn-search">Search</button>
+                </div>
+            </div>
+            <div class="hero-img-side">
+                <div class="image-mask"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="counter-section">
+        <div class="counter-grid">
+            <div class="count-item"><h3>10k+</h3><p>Active Tutors</p></div>
+            <div class="count-item"><h3>50k+</h3><p>Success Stories</p></div>
+            <div class="count-item"><h3>150+</h3><p>Study Topics</p></div>
+            <div class="count-item"><h3>24/7</h3><p>Support Team</p></div>
+        </div>
+    </section>
+
+    <section id="process" class="how-it-works">
+        <div class="section-heading">
+            <h2>The Simple Three-Step Journey</h2>
+        </div>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-indicator">01</div>
+                <h3>Identify Needs</h3>
+                <p>Browse our extensive list of subjects and filter tutors by your budget and schedule.</p>
+            </div>
+            <div class="step-card active-step">
+                <div class="step-indicator">02</div>
+                <h3>Schedule Session</h3>
+                <p>Book a time slot that works for you and confirm your session through our secure system.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-indicator">03</div>
+                <h3>Learn Online</h3>
+                <p>Enter our virtual classroom and start improving your grades with expert guidance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="subjects" class="subject-categories">
+        <div class="section-heading">
+            <h2>Our Top Subjects</h2>
+        </div>
+        <div class="subjects-grid">
+            <div class="sub-pill">Mathematics</div>
+            <div class="sub-pill">Physics</div>
+            <div class="sub-pill">Chemistry</div>
+            <div class="sub-pill">Computer Science</div>
+            <div class="sub-pill">English Literature</div>
+            <div class="sub-pill">Economics</div>
+            <div class="sub-pill">History</div>
+            <div class="sub-pill">Fine Arts</div>
+        </div>
+    </section>
+
+    <section id="tutors" class="tutor-marketplace">
+        <div class="section-heading">
+            <h2>Highly Recommended Tutors</h2>
+        </div>
+        <div class="tutor-cards-grid">
+            <div class="tutor-card-item" data-name="Mark Stevenson" data-sub="Math Specialist" data-rate="5.0" data-price="$40/hr" data-img="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80">
+                <img src="./assets/teacher1.avif" alt="Tutor">
+                <h3>Mark Stevenson</h3>
+                <p>Math Specialist</p>
+                <div class="card-price-tag">$40/hour</div>
+                <button class="btn-profile-view">View Profile</button>
+            </div>
+            <div class="tutor-card-item" data-name="Linda Grey" data-sub="English Professor" data-rate="4.9" data-price="$30/hr" data-img="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80">
+                <img src="./assets/teacher2.avif" alt="Tutor">
+                <h3>Linda Grey</h3>
+                <p>English Professor</p>
+                <div class="card-price-tag">$30/hour</div>
+                <button class="btn-profile-view">View Profile</button>
+            </div>
+            <div class="tutor-card-item" data-name="Alex Chen" data-sub="Web Development" data-rate="5.0" data-price="$50/hr" data-img="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80">
+                <img src="./assets/teacher3.avif" alt="Tutor">
+                <h3>Alex Chen</h3>
+                <p>Web Development</p>
+                <div class="card-price-tag">$50/hour</div>
+                <button class="btn-profile-view">View Profile</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-plans">
+        <div class="section-heading">
+            <h2>Select Your Plan</h2>
+        </div>
+        <div class="pricing-wrapper">
+            <div class="plan-card">
+                <h3>Free Student</h3>
+                <div class="plan-price">$0<span>/month</span></div>
+                <p>Pay as you go with standard booking fees.</p>
+                <button class="btn-plan-basic">Get Started</button>
+            </div>
+            <div class="plan-card pro-plan">
+                <h3>Elite Student</h3>
+                <div class="plan-price">$25<span>/month</span></div>
+                <p>Zero booking fees and priority tutor matching.</p>
+                <button class="btn-plan-pro">Upgrade Now</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-inner">
+            <div class="footer-about">
+                <div class="brand-logo">ACADEMIA</div>
+                <p>The leading global marketplace for quality education and professional tutoring services.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Navigation</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-links-col">
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Safety</a>
+            </div>
+        </div>
+        <div class="footer-bottom-text">
+            &copy; 2025 Academia Connect Platform. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
